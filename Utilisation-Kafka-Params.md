@@ -1,6 +1,6 @@
 Utilisez cette fonction 
 ```
-Scala
+   Scala
 /**
    * cette fonction récupère les paramètres de connexion à un cluster Kafka
    * @param kafkaBootStrapServers : adresses IP (avec port) des agents du cluster Kafka
